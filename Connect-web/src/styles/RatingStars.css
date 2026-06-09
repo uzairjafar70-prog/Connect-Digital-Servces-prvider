@@ -1,0 +1,41 @@
+.rating-stars {
+  display: flex;
+  gap: 8px;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.star-btn:disabled {
+  cursor: default;
+}
+
+.star-btn svg {
+  color: var(--border-color);
+  transition: var(--transition);
+}
+
+.star-btn.interactive:hover svg,
+.star-btn svg.filled {
+  color: var(--warning-color);
+  fill: currentColor;
+}
+
+@media (max-width: 768px) {
+  .rating-stars {
+    gap: 6px;
+  }
+
+  .star-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+}

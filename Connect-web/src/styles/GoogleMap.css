@@ -1,0 +1,23 @@
+.google-map-wrapper {
+  position: relative;
+}
+
+.google-map-container {
+  width: 100%;
+  min-height: 320px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  background: var(--light-bg);
+}
+
+.map-loading,
+.map-error {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: var(--light-bg);
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  text-align: center;
+}
